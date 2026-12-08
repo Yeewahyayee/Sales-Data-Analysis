@@ -1,0 +1,13 @@
+﻿sale_id,order_date,product,category,quantity,unit_price,region,revenue,month
+1001,2026-01-05,Keyboard,Accessories,2,850,Bangkok,1700,2026-01
+1002,2026-01-07,Mouse,Accessories,3,450,Chiang Mai,1350,2026-01
+1003,2026-01-10,Monitor,Electronics,1,5200,Bangkok,5200,2026-01
+1004,2026-01-12,USB Cable,Accessories,5,120,Phuket,600,2026-01
+1005,2026-02-02,Laptop,Electronics,1,24500,Bangkok,24500,2026-02
+1006,2026-02-04,Mouse,Accessories,2,450,Chiang Mai,900,2026-02
+1007,2026-02-15,Keyboard,Accessories,1,850,Phuket,850,2026-02
+1008,2026-02-20,Monitor,Electronics,2,5200,Bangkok,10400,2026-02
+1009,2026-03-01,Laptop,Electronics,1,24500,Chiang Mai,24500,2026-03
+1010,2026-03-05,USB Cable,Accessories,10,120,Bangkok,1200,2026-03
+1011,2026-03-11,Mouse,Accessories,4,450,Phuket,1800,2026-03
+1012,2026-03-19,Keyboard,Accessories,2,850,Bangkok,1700,2026-03

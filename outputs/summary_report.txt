@@ -1,0 +1,16 @@
+
+SALES DATA ANALYSIS REPORT
+==========================
+
+Total Revenue: 74,700.00 THB
+Total Orders: 12
+Total Units Sold: 34
+Average Order Value: 6,225.00 THB
+
+Top Product: Laptop
+Product Revenue: 49,000.00 THB
+
+Top Category: Electronics
+Category Revenue: 64,600.00 THB
+
+Rows Removed During Cleaning: 0
