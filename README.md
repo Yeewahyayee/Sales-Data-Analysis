@@ -28,7 +28,7 @@ This project uses a sample sales dataset created for educational purposes.
 
 ## How to Run
 1. Clone this repository: 
-   git clone https://github.com/your-username/Sales-Data-Analysis.git
+   git clone https://github.com/Yeewahyayee/Sales-Data-Analysis.git
 
 2. Navigate to the project directory:
    cd Sales-Data-Analysis
