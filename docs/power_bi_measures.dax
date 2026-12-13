@@ -1,0 +1,20 @@
+-- Rename the imported table to Sales in Power BI before creating these measures.
+
+Total Revenue =
+SUM(Sales[revenue])
+
+Total Orders =
+DISTINCTCOUNT(Sales[sale_id])
+
+Total Units Sold =
+SUM(Sales[quantity])
+
+Average Order Value =
+DIVIDE([Total Revenue], [Total Orders], 0)
+
+Revenue Share by Category =
+DIVIDE(
+    [Total Revenue],
+    CALCULATE([Total Revenue], ALL(Sales[category])),
+    0
+)

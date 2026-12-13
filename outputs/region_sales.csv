@@ -1,4 +1,4 @@
-﻿region,revenue
-Bangkok,44700
-Chiang Mai,26750
-Phuket,3250
+﻿region,revenue,units_sold,total_orders
+Bangkok,44700,18,6
+Chiang Mai,26750,6,3
+Phuket,3250,10,3

@@ -1,0 +1,9 @@
+﻿metric,count
+Raw rows,12
+Clean rows,12
+Rejected rows,0
+Exact duplicate rows,0
+Rows with missing required text,0
+Rows with invalid order date,0
+Rows with invalid quantity,0
+Rows with invalid unit price,0

@@ -1,0 +1,26 @@
+BUSINESS INSIGHTS
+=================
+
+1. Category performance
+Electronics generated the highest revenue: 64,600.00 THB (86.48% of total revenue).
+Business consideration: Review stock availability and sales performance for this category. Check profit margin and inventory turnover before increasing purchasing budgets.
+
+2. Product performance
+Laptop was the top product by revenue, generating 49,000.00 THB (65.60% of total revenue) from 2 units.
+USB Cable had the highest unit volume (15 units), showing that the product with the most units sold is not necessarily the product with the highest revenue.
+Business consideration: Compare revenue, units sold, and product costs together. Consider testing bundles between high-revenue products and complementary accessories.
+
+3. Regional performance
+Bangkok contributed the most revenue: 44,700.00 THB (59.84% of total).
+Business consideration: Compare regions using customer count, store size, and marketing spend before deciding how to allocate regional resources.
+
+4. Monthly performance
+2026-02 had the highest recorded monthly revenue (36,650.00 THB) among the months included in this dataset.
+Business consideration: Continue monitoring monthly results using complete and consistently collected months before making seasonality or growth conclusions.
+
+5. Data limitations
+The dataset contains 12 valid rows from 2026-01-05 to 2026-03-19.
+The dataset does not contain product costs or operating expenses, so this project calculates revenue, not profit.
+The dataset also lacks customer, discount, and inventory fields, so customer behavior, discount effectiveness, and stock turnover cannot be evaluated.
+
+Interpret these findings as observations from the supplied sample, not as proof of long-term business trends.
